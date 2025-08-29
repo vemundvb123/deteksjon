@@ -1,5 +1,3 @@
-# deteksjon
-make sure to be on the master branch, at https://github.com/Vemund1999/deteksjon/tree/master
 
 the .pt models are not included in the project for now due to big file sizes.
 
