@@ -11,19 +11,26 @@ the project also creates a coordinate system for the cars.
 
 
 # how to run
-Use python version 3.8.10
+Use python version 3.8.10 or 3.12
 
-Install dependencies from the requirements.txt
+Install dependencies from the requirements.txt files. Choose which file depending on your python version.
+
+Use requirements_3_8_remote.txt if a remote server is used.
 ```
 pip install -r requirements.txt
 ```
 
-there is currently no model included in the project.
-first such a model has to be trained by running all the cells in
+Model is not included in the project.
+A model can be trained using the notebook.
+
 ```
 training/car_and_carplate_detection.ipynb
 ```
+
+The dataset is also gathered from the notebook.
+Run all the cells to train the model.
 then the best.pt model has to be refrenced in the main.py file at
+
 ```
 tracker = Tracker('best.pt')
 ```
