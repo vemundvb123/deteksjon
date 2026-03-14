@@ -11,6 +11,13 @@ the project also creates a coordinate system for the cars.
 
 
 # how to run
+Use python version 3.8.10
+
+Install dependencies from the requirements.txt
+```
+pip install -r requirements.txt
+```
+
 there is currently no model included in the project.
 first such a model has to be trained by running all the cells in
 ```
